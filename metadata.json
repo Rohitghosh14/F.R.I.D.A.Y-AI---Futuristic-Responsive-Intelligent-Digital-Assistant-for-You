@@ -1,0 +1,6 @@
+{
+  "name": "F.R.I.D.A.Y AI",
+  "description": "Futuristic Responsive Intelligent Digital Assistant for You. Includes Voice AI assistant, notes editor, Kanban directives, study notebooks, extension marketplace, and Live scifi telemetry analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

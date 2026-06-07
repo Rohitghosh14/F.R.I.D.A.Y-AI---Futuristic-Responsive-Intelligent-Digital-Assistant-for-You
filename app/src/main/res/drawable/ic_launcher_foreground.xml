@@ -1,0 +1,39 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Holographic outer glow arc -->
+    <path
+        android:strokeColor="#00DAF3"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M 54,16 A 38,38 0 1,1 53.99,16" />
+
+    <!-- Dashed secondary ring -->
+    <path
+        android:strokeColor="#F8ACFF"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M 54,26 A 28,28 0 1,1 53.99,26" />
+
+    <!-- Center core dot with glow details -->
+    <path
+        android:fillColor="#ffffff"
+        android:pathData="M 54,50 A 4,4 0 1,1 53.99,50" />
+    <path
+        android:strokeColor="#00DAF3"
+        android:strokeWidth="1"
+        android:fillColor="#00000000"
+        android:pathData="M 54,46 A 8,8 0 1,1 53.99,46" />
+
+    <!-- Scifi targeting crosshairs ticks -->
+    <path
+        android:strokeColor="#00DAF3"
+        android:strokeWidth="2"
+        android:pathData="M 54,10 L 54,18 M 54,90 L 54,98 M 10,54 L 18,54 M 90,54 L 98,54" />
+
+</vector>
